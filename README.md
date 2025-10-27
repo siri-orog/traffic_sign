@@ -1,6 +1,4 @@
-Got it 👍
-Here’s a **simpler, student-friendly README.md** — short, clear, and easy to understand.
-You can directly copy this into your **README.md** file in your GitHub repository.
+
 
 ---
 
